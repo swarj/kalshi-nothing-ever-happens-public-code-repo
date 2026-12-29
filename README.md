@@ -1,6 +1,6 @@
 # Does Nothing Ever Happen? Longshots, Deadlines and Inertia on Kalshi
 
-Note: Private Repo with Kalshi data and CSVs available upon request.
+**Note**: Private Repo with Kalshi data and CSVs available upon request.
 
 Python code for a study of 6,000 settled markets on Kalshi, a prediction market exchange.
 
