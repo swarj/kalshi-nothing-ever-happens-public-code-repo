@@ -10,7 +10,7 @@ Python code for a study of 6,000 settled markets on Kalshi, a prediction market 
 - **A deadline premium:** are "will X happen by this date" markets more overpriced than other markets at the same price?
 - **Inertia:** do 'Yes' prices fall too slowly while nothing happens, or do daily price moves carry on in the same direction?
 
-This repository has the code only. It does not include Kalshi data, results or the paper.
+This repository has the code only. It does not include Kalshi data, results or the paper. (Kalshi ToS)
 
 ## How it works
 
