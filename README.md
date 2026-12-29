@@ -1,5 +1,7 @@
 # Does Nothing Ever Happen? Longshots, Deadlines and Inertia on Kalshi
 
+Note: Private Repo with Kalshi data and CSVs available upon request.
+
 Python code for a study of 6,000 settled markets on Kalshi, a prediction market exchange.
 
 "Nothing ever happens" is the idea that betting 'No' on prediction markets pays off because traders overestimate the chance that something will happen. 'No' does win most of the time, but that alone doesn't show 'Yes' is overpriced. This code tests three explanations:
