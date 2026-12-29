@@ -1,0 +1,16 @@
+# Everything the scripts download or write. Kalshi data does not belong in this repo.
+data/
+results/
+*.csv
+*.csv.gz
+*.jsonl
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
